@@ -73,10 +73,6 @@ The skill is called `color-cheat-sheet`. The rules cover brand palettes as well 
 - WCAG 2.2 is the current W3C Recommendation. WCAG 3.0 is still a working draft whose requirements will change, so the skill does not use it or APCA for pass/fail decisions. Details in [docs/wcag-notes.md](docs/wcag-notes.md).
 - Focus Appearance (2.4.13) is Level AAA in WCAG 2.2, per the W3C Understanding document. Some third-party summaries list it as AA.
 
-## Social preview image
-
-The thumbnail at the top of this README is `assets/social-preview/color-cheat-sheet-social-preview.png` (1280 × 640 px). Upload the same file under the repository's Settings, in the Social preview section, so it shows when the link is shared. The design brief it was made from is in [docs/thumbnail-prompt.md](docs/thumbnail-prompt.md).
-
 ## Author
 
 Yusuf Abdul Qohhar ([@yusabdul](https://github.com/yusabdul))
