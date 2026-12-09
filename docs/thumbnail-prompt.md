@@ -16,7 +16,7 @@ It must do three things at a glance, including when it is shrunk to about 320 px
 
 ### What the repo is (for context only, do not write this on the image)
 
-A skill for Claude, an AI assistant. It gives Claude a checklist of color rules for UI and brand work (palettes, color roles, contrast, accessibility) so Claude can build and review colors properly. The audience is designers and developers.
+A skill for AI coding agents (Claude Code, Codex, Gemini Antigravity, Grok Build). It gives the agent a checklist of color rules for UI and brand work (palettes, color roles, contrast, accessibility) so it can build and review colors properly. The audience is designers and developers.
 
 ## 2. Deliverables
 

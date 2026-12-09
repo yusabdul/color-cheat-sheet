@@ -1,6 +1,6 @@
 ---
 name: color-cheat-sheet
-description: Use when choosing, building, or reviewing colors for a UI, brand, or palette: palette structure, color roles, states, dark mode, contrast, and WCAG 2.2 color checks.
+description: Use when choosing, building, or reviewing colors for a UI, brand, or palette. Covers palette structure, color roles, interactive states, dark mode, contrast ratios, and WCAG 2.2 color checks.
 ---
 
 # Color Cheat Sheet

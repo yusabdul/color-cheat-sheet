@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 - 2026-12-09
+
+- Made the repo agent-neutral. It now covers Claude Code, Codex, Gemini Antigravity and Grok Build.
+- Added `scripts/install.sh` and `docs/platforms.md`.
+- Rewrote the skill description and README intro. The description now says what the skill covers and when to use it.
+
 ## 1.0.0 - 2026-12-09
 
 - First version of the `color-cheat-sheet` skill.
